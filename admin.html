@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <h2>Admin Dashboard</h2>
+
+<!-- Add Member -->
+<h3>Add Member</h3>
+<input type="text" id="memberName" placeholder="Name">
+<input type="email" id="memberEmail" placeholder="Email">
+<button onclick="addMember()">Add Member</button>
+
+<!-- Create Bill -->
+<h3>Create Bill</h3>
+<input type="email" id="billEmail" placeholder="Member Email">
+<input type="number" id="billAmount" placeholder="Amount">
+<button onclick="createBill()">Create Bill</button>
+
+<!-- Notification -->
+<h3>Send Notification</h3>
+<input type="text" id="notificationText" placeholder="Message">
+<button onclick="sendNotification()">Send</button>
+
+<!-- Export Report -->
+<h3>Export Member Report</h3>
+<button onclick="exportMembers()">Export Members CSV</button>
+
+<h3>Export Billing Report</h3>
+<button onclick="exportBills()">Export Bills CSV</button>
+<!-- Supplement Store -->
+<h3>Add Supplement Item</h3>
+<input type="text" id="supplementName" placeholder="Supplement Name">
+<input type="number" id="supplementPrice" placeholder="Price">
+<button onclick="addSupplement()">Add Supplement</button>
+
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>

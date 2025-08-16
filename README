@@ -1,0 +1,82 @@
+# 🧑‍💼 Member Dashboard – Firebase Web App
+
+A responsive member dashboard built with Firebase and modular JavaScript. Members can view bills, notifications, supplements, and diet plans—all securely loaded based on authentication.
+
+---
+
+## 🔧 Technologies Used
+
+- **Firebase Authentication** – Secure login and session management  
+- **Firebase Firestore** – Real-time database for bills, notifications, supplements, and diet plans  
+- **Modular JavaScript** – Clean, maintainable codebase  
+- **Chart.js (admin only)** – Visual logging dashboard  
+- **Role-Based Access Control (RBAC)** – Secure admin/member separation  
+- **Logging System** – Tracks user/admin actions via `logAction()`  
+
+---
+
+
+
+---
+
+## 🚀 Features
+
+### ✅ Member Dashboard (`member.html`)
+- View personal **bills**
+- See latest **notifications**
+- Browse **available supplements**
+- Access weekly **diet plans**
+- Auto-redirect to login if not authenticated
+
+### ✅ Admin Dashboard (`admin.html`)
+- Add teachers and approve students
+- View logs with Chart.js
+- Export reports in CSV format
+- Role-based access control
+
+---
+
+## 🔐 Authentication Flow
+
+- Firebase `onAuthStateChanged()` monitors login state  
+- If user is authenticated, data loads dynamically  
+- If not, user is redirected to `login.html`
+
+---
+
+## 📦 Setup Instructions
+
+1. Clone the repo  
+2. Add your Firebase config to `firebase-config.js`  
+3. Ensure Firestore has collections:
+   - `bills`, `notifications`, `supplements`, `dietDetails`, `logs`
+4. Host with Firebase or any static server
+
+---
+
+## 📮 Postman Collection
+
+Includes:
+- `GET /bills?email=...`
+- `GET /notifications`
+- `GET /supplements`
+- `GET /dietDetails`
+
+> Make sure to attach your updated Postman collection with sample responses.
+
+
+## 👨‍💻 Developer
+
+**Aditya Deshmukh**  
+java full stack Developer | full stack web developer| Coding Enthusiast | crafting responsive web applications.
+
+---
+
+## 📌 Notes
+
+- All modules are modular and scalable  
+- Logging is centralized via `logger.js`  
+- Admin panel is protected via RBAC  
+- UI follows Apple-inspired clean design
+
+---
